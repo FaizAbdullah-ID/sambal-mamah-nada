@@ -93,7 +93,7 @@
                         <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer"
                             class="px-5 py-3.5 rounded-full bg-halal-emerald text-on-primary font-label-lg text-label-lg hover:bg-halal-emerald/90 transition-all shadow-sm flex items-center gap-2">
                             <span class="material-symbols-outlined text-[18px]">chat</span>
-                            <span>Pesan via WhatsApp</span>
+                            <span>ChatBot</span>
                         </a>
                         <a href="{{ $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
                             class="px-5 py-3.5 rounded-full bg-[#EE4D2D] text-white font-label-lg text-label-lg hover:bg-[#d73211] transition-all shadow-sm flex items-center gap-2">
