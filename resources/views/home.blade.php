@@ -156,7 +156,7 @@
                                         <span class="material-symbols-outlined text-[18px]">chat</span>
                                         <span>Pesan WhatsApp</span>
                                     </a>
-                                    <a href="{{ $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
+                                    <a href="{{ !empty($produk['shopee_url']) ? $produk['shopee_url'] : $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
                                         class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-[#EE4D2D] text-white font-label-md text-label-md shadow-sm hover:bg-[#d73211] transition-all text-center">
                                         <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
                                         <span>Shopee</span>

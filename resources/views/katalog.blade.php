@@ -150,7 +150,7 @@
                                     <span>Pesan via WhatsApp</span>
                                 </a>
 
-                                <a href="{{ $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
+                                <a href="{{ !empty($item['shopee_url']) ? $item['shopee_url'] : $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
                                     class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-[#EE4D2D] text-white font-label-lg text-label-lg shadow-sm hover:bg-[#d73211] active:scale-95 transition-all text-center"
                                     title="Beli di Marketplace Shopee">
                                     <span class="material-symbols-outlined text-[18px]">shopping_bag</span>

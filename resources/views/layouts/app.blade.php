@@ -6,6 +6,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', config('sambal.brand') . ' - ' . config('sambal.tagline') . ' | ' . config('sambal.asal'))</title>
     <meta name="description" content="@yield('description', config('sambal.deskripsi_singkat'))">
+    <link rel="icon" type="image/jpeg" href="{{ asset('images/logo-mamahnada.jpg') }}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

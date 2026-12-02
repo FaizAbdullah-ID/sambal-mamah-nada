@@ -14,16 +14,14 @@
     <div class="h-[3px] w-full bg-gradient-to-r from-pastry-gold via-secondary-container to-pastry-gold opacity-80">
     </div>
 
-    <div class="w-full max-w-[1240px] mx-auto px-margin md:px-margin-desktop pt-space-xl pb-space-lg">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop mb-space-xl">
+    <div class="w-full px-4 sm:px-6 lg:px-10 pt-8 pb-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 lg:gap-8 mb-6">
 
             {{-- Brand --}}
             <div class="lg:col-span-4 flex flex-col gap-space-sm">
                 <div class="flex items-center gap-space-sm">
-                    <div
-                        class="w-10 h-10 rounded-full bg-white flex items-center justify-center ring-2 ring-pastry-gold">
-                        <span class="material-symbols-outlined text-primary text-[20px]">set_meal</span>
-                    </div>
+                    <img src="{{ asset('images/logo-mamahnada.jpg') }}" alt="Logo {{ config('sambal.brand') }}"
+                        class="w-10 h-10 rounded-full object-cover ring-2 ring-pastry-gold bg-white">
                     <div>
                         <span class="font-headline-md text-headline-md text-white tracking-tight leading-none block">{{ config('sambal.brand') }}</span>
                         <span class="font-label-sm text-label-sm text-secondary-fixed italic">&ldquo;{{ config('sambal.tagline') }}&rdquo; &bull; {{ config('sambal.asal') }}</span>
@@ -87,19 +85,19 @@
                 <h4 class="font-title-lg text-title-lg text-white">Pemesanan Online</h4>
                 <p class="font-body-sm text-body-sm text-white/90">Pesan langsung ke WhatsApp resmi atau belanja melalui marketplace Shopee.</p>
                 
-                <div class="flex flex-col gap-2 pt-1">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
                     {{-- Tombol WhatsApp --}}
                     <a href="{{ $waFooter }}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-space-xs px-4 py-2.5 rounded-xl bg-pastry-gold text-spiced-clove font-label-lg text-label-lg hover:bg-secondary-container transition-all shadow-md">
-                        <span class="material-symbols-outlined text-[20px]">chat</span>
-                        <span>WhatsApp: {{ config('sambal.kontak.wa_tampil') }}</span>
+                        class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-pastry-gold text-spiced-clove text-xs font-bold hover:bg-secondary-container transition-all shadow-md">
+                        <span class="material-symbols-outlined text-[16px]">chat</span>
+                        <span>WhatsApp</span>
                     </a>
 
                     {{-- Tombol Shopee --}}
                     <a href="{{ $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center justify-center gap-space-xs px-4 py-2.5 rounded-xl bg-[#EE4D2D] text-white font-label-lg text-label-lg hover:bg-[#d73211] transition-all shadow-md">
-                        <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
-                        <span>Beli di Shopee</span>
+                        class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#EE4D2D] text-white text-xs font-bold hover:bg-[#d73211] transition-all shadow-md">
+                        <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                        <span>Shopee</span>
                     </a>
                 </div>
 
