@@ -87,7 +87,7 @@
                     <div class="flex flex-wrap items-center gap-3 pt-3">
                         <a href="{{ route('katalog') }}"
                             class="px-6 py-3.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary-container transition-all flex items-center gap-2">
-                            <span>Lihat Katalog Varian</span>
+                            <span>Lihat Katalog</span>
                             <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
                         </a>
                         <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer"
@@ -156,7 +156,8 @@
                                         <span class="material-symbols-outlined text-[18px]">chat</span>
                                         <span>Pesan WhatsApp</span>
                                     </a>
-                                    <a href="{{ !empty($produk['shopee_url']) ? $produk['shopee_url'] : $shopeeUrl }}" target="_blank" rel="noopener noreferrer"
+                                    <a href="{{ !empty($produk['shopee_url']) ? $produk['shopee_url'] : $shopeeUrl }}"
+                                        target="_blank" rel="noopener noreferrer"
                                         class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-[#EE4D2D] text-white font-label-md text-label-md shadow-sm hover:bg-[#d73211] transition-all text-center">
                                         <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
                                         <span>Shopee</span>
