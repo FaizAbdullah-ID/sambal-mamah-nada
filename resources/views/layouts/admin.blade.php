@@ -40,6 +40,30 @@
                     <span class="material-symbols-outlined text-[20px]">inventory_2</span>
                     <span>Kelola Produk</span>
                 </a>
+                @php
+                    $unreadFeedbackCount = \App\Models\Feedback::where('is_read', false)->count();
+                    $unreadChatCount = \App\Models\ChatMessage::where('sender', 'user')->where('is_read', false)->count();
+                @endphp
+                <a href="{{ route('admin.feedback.index') }}"
+                    class="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors {{ request()->routeIs('admin.feedback.*') ? 'bg-white/15 text-white' : 'text-parchment-base/80 hover:bg-white/10 hover:text-white' }}">
+                    <span class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-[20px]">rate_review</span>
+                        <span>Kritik &amp; Saran</span>
+                    </span>
+                    @if ($unreadFeedbackCount > 0)
+                        <span class="px-2 py-0.5 rounded-full bg-pastry-gold text-spiced-clove text-[11px] font-bold">{{ $unreadFeedbackCount }}</span>
+                    @endif
+                </a>
+                <a href="{{ route('admin.chat.index') }}"
+                    class="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors {{ request()->routeIs('admin.chat.*') ? 'bg-white/15 text-white' : 'text-parchment-base/80 hover:bg-white/10 hover:text-white' }}">
+                    <span class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-[20px]">forum</span>
+                        <span>Chat Pelanggan</span>
+                    </span>
+                    @if ($unreadChatCount > 0)
+                        <span class="px-2 py-0.5 rounded-full bg-pastry-gold text-spiced-clove text-[11px] font-bold">{{ $unreadChatCount }}</span>
+                    @endif
+                </a>
                 <a href="{{ route('home') }}" target="_blank"
                     class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-parchment-base/80 hover:bg-white/10 hover:text-white transition-colors">
                     <span class="material-symbols-outlined text-[20px]">open_in_new</span>
@@ -74,6 +98,8 @@
 
         @yield('content')
     </main>
+
+    @include('admin.partials.chat-float')
 
 </body>
 </html>

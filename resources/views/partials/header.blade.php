@@ -4,6 +4,7 @@
         ['label' => 'Katalog Varian', 'route' => 'katalog'],
         ['label' => 'Lokasi Toko', 'route' => 'lokasi'],
         ['label' => 'Kontak', 'route' => 'kontak'],
+        ['label' => 'Kritik & Saran', 'route' => 'feedback.index'],
     ];
     $waNavbar = 'https://wa.me/' . config('sambal.kontak.wa_link', '6285555516689') . '?text=' . rawurlencode(config('sambal.kontak.wa_default_msg', 'Halo Mamah Nada, saya mau pesan Sambal.'));
 @endphp
@@ -59,6 +60,11 @@
                             <p class="text-xs text-on-surface-variant">Masuk sebagai</p>
                             <p class="text-sm font-semibold text-primary truncate">{{ auth()->user()->name }}</p>
                         </div>
+                        <a href="{{ route('profile.edit') }}"
+                            class="flex items-center gap-2.5 px-4 py-2.5 text-sm text-on-surface hover:bg-parchment-base hover:text-primary transition-colors">
+                            <span class="material-symbols-outlined text-[18px]">manage_accounts</span>
+                            <span>Edit Profil</span>
+                        </a>
                         @if (auth()->user()->role === 'admin')
                             <a href="{{ route('admin.dashboard') }}"
                                 class="flex items-center gap-2.5 px-4 py-2.5 text-sm text-on-surface hover:bg-parchment-base hover:text-primary transition-colors">
